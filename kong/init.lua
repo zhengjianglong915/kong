@@ -628,6 +628,8 @@ local Kong = {}
 
 
 function Kong.init()
+  ngx.log(ngx.WARN, "[DEBUG_LOG] start Kong.init" .. "--------------")
+
   local pl_path = require "pl.path"
   local conf_loader = require "kong.conf_loader"
 
